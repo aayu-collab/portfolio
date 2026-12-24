@@ -1,6 +1,7 @@
 export const PERSONAL_INFO = {
   name: 'Ayushi Rai',
   initials: 'AR',
+  avatarUrl: '/profile.jpg',
   email: 'aayuknwn@gmail.com',
   location: 'Ghaziabad, Uttar Pradesh',
   headline: 'Building Ideas Into Real-World Digital Experiences.',

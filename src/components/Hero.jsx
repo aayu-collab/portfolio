@@ -123,23 +123,33 @@ export default function Hero() {
           {/* Left Column */}
           <div className="lg:col-span-7 min-w-0 flex flex-col items-start">
             <motion.div
-              initial={{ opacity: 0, y: 12 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.35 }}
-              className="inline-flex items-center gap-2 rounded-full border border-violet-500/30 bg-violet-500/10 px-3.5 py-1.5 text-xs font-mono text-violet-200 mb-5"
-            >
-              <Sparkles className="w-3.5 h-3.5 text-sky-400 shrink-0" />
-              <span>Aspiring Software Engineer &bull; B.Tech CSE</span>
-            </motion.div>
-
-            <motion.p
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.35, delay: 0.04 }}
-              className="text-base sm:text-lg font-medium text-sky-300 tracking-wide mb-2"
+              transition={{ duration: 0.35 }}
+              className="flex items-center gap-4 mb-5"
             >
-              Hi, I&apos;m <span className="text-white font-semibold">{PERSONAL_INFO.name}</span>
-            </motion.p>
+              <div className="relative shrink-0 p-[2.5px] rounded-full bg-gradient-to-br from-violet-500 via-purple-500 to-sky-400 shadow-[0_0_28px_-4px_rgba(139,92,246,0.6)]">
+                <img
+                  src={PERSONAL_INFO.avatarUrl}
+                  alt={PERSONAL_INFO.name}
+                  className="h-16 w-16 sm:h-20 sm:w-20 rounded-full object-cover object-[50%_18%] bg-[#090a12]"
+                />
+                <span
+                  aria-hidden="true"
+                  title="Open to Opportunities"
+                  className="absolute bottom-0.5 right-0.5 h-3.5 w-3.5 rounded-full bg-emerald-400 border-2 border-[#05060a]"
+                />
+              </div>
+              <div className="min-w-0">
+                <div className="inline-flex items-center gap-2 rounded-full border border-violet-500/30 bg-violet-500/10 px-3 py-1 text-[11px] sm:text-xs font-mono text-violet-200 mb-1.5">
+                  <Sparkles className="w-3 h-3 text-sky-400 shrink-0" />
+                  <span className="truncate">Aspiring Software Engineer &bull; B.Tech CSE</span>
+                </div>
+                <p className="text-base sm:text-lg font-medium text-sky-300 tracking-wide">
+                  Hi, I&apos;m <span className="text-white font-semibold">{PERSONAL_INFO.name}</span>
+                </p>
+              </div>
+            </motion.div>
 
             <motion.h1
               initial={{ opacity: 0.92, y: 10 }}
