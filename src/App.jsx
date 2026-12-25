@@ -46,14 +46,14 @@ export default function App() {
 
   return (
     <MotionConfig reducedMotion="user">
-      <div className="relative min-h-screen overflow-x-hidden bg-[#1a1410] text-[#F5EBD4] selection:bg-[#DEB67C]/30 selection:text-[#F5EBD4]">
+      <div className="relative min-h-screen overflow-x-hidden bg-[#191724] text-[#EFF6D5] selection:bg-[#65A5B6]/35 selection:text-[#EFF6D5]">
         {/* Global Subtle Ambient Backdrop */}
         <div
           aria-hidden="true"
           className="pointer-events-none fixed inset-0 z-0 overflow-hidden"
         >
-          <div className="absolute top-[35%] -left-48 h-[420px] w-[420px] rounded-full bg-[#9A8168]/15 blur-[140px]" />
-          <div className="absolute top-[65%] -right-48 h-[420px] w-[420px] rounded-full bg-[#DEB67C]/12 blur-[140px]" />
+          <div className="absolute top-[30%] -left-48 h-[420px] w-[420px] rounded-full bg-[#65A5B6]/15 blur-[140px]" />
+          <div className="absolute top-[65%] -right-48 h-[420px] w-[420px] rounded-full bg-[#95C7A8]/14 blur-[140px]" />
         </div>
 
         <Navbar activeSection={activeSection} />

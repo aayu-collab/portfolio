@@ -37,7 +37,7 @@ export default function ProjectModal({ project, onClose }) {
           {/* Backdrop */}
           <div
             onClick={onClose}
-            className="fixed inset-0 bg-[#100c09]/80 backdrop-blur-sm"
+            className="fixed inset-0 bg-[#0e0d16]/80 backdrop-blur-sm"
           />
 
           {/* Modal Panel */}
@@ -46,13 +46,13 @@ export default function ProjectModal({ project, onClose }) {
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.95, y: 12 }}
             transition={{ duration: 0.18, ease: [0.22, 1, 0.36, 1] }}
-            className="relative z-10 w-full max-w-2xl max-h-[90vh] overflow-y-auto rounded-2xl glass-panel border border-[#DEB67C]/25 shadow-2xl"
+            className="relative z-10 w-full max-w-2xl max-h-[90vh] overflow-y-auto rounded-2xl glass-panel border border-[#65A5B6]/35 shadow-2xl"
           >
             <button
               type="button"
               onClick={onClose}
               aria-label="Close project details"
-              className="absolute top-3.5 right-3.5 z-20 inline-flex h-9 w-9 items-center justify-center rounded-xl bg-[#1a1410]/80 border border-[#F5EBD4]/20 text-[#F5EBD4] hover:bg-[#1a1410] hover:text-[#DEB67C] transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#DEB67C]"
+              className="absolute top-3.5 right-3.5 z-20 inline-flex h-9 w-9 items-center justify-center rounded-xl bg-[#191724]/85 border border-[#EFF6D5]/20 text-[#EFF6D5] hover:bg-[#191724] hover:text-[#95C7A8] transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#65A5B6]"
             >
               <X className="w-4 h-4" />
             </button>
@@ -66,38 +66,38 @@ export default function ProjectModal({ project, onClose }) {
                 >
                   {project.category}
                 </span>
-                <span className="text-xs font-mono text-[#b1a08d]">
+                <span className="text-xs font-mono text-[#9ea69c]">
                   Featured Project
                 </span>
               </div>
 
               <h3
                 id="project-modal-title"
-                className="font-display text-2xl sm:text-3xl font-bold text-[#F5EBD4]"
+                className="font-display text-2xl sm:text-3xl font-bold text-[#EFF6D5]"
               >
                 {project.name}
               </h3>
-              <p className="mt-1 text-sm sm:text-base font-medium text-[#DEB67C]">
+              <p className="mt-1 text-sm sm:text-base font-medium text-[#65A5B6]">
                 {project.title}
               </p>
 
-              <p className="mt-4 text-sm sm:text-base text-[#dfd3bc] leading-relaxed">
+              <p className="mt-4 text-sm sm:text-base text-[#d5ddc1] leading-relaxed">
                 {project.description}
               </p>
 
               {/* Architecture & Key Capabilities */}
               <div className="mt-6">
-                <h4 className="flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-[#b1a08d] mb-3">
-                  <Layers className="w-3.5 h-3.5 text-[#DEB67C]" />
+                <h4 className="flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-[#9ea69c] mb-3">
+                  <Layers className="w-3.5 h-3.5 text-[#95C7A8]" />
                   <span>Key Highlights</span>
                 </h4>
                 <ul className="space-y-2.5">
                   {project.highlights.map((item, idx) => (
                     <li
                       key={idx}
-                      className="flex items-start gap-2.5 text-sm text-[#dfd3bc]"
+                      className="flex items-start gap-2.5 text-sm text-[#d5ddc1]"
                     >
-                      <CheckCircle2 className="w-4 h-4 text-[#DEB67C] shrink-0 mt-0.5" />
+                      <CheckCircle2 className="w-4 h-4 text-[#95C7A8] shrink-0 mt-0.5" />
                       <span>{item}</span>
                     </li>
                   ))}
@@ -106,14 +106,14 @@ export default function ProjectModal({ project, onClose }) {
 
               {/* Tech Stack */}
               <div className="mt-6">
-                <h4 className="text-xs font-mono uppercase tracking-wider text-[#b1a08d] mb-3">
+                <h4 className="text-xs font-mono uppercase tracking-wider text-[#9ea69c] mb-3">
                   Tech Stack
                 </h4>
                 <div className="flex flex-wrap gap-2">
                   {project.techStack.map((tech) => (
                     <span
                       key={tech}
-                      className="px-3 py-1 rounded-lg border border-[#F5EBD4]/12 bg-[#1a1410]/55 text-xs font-mono text-[#edd9b7]"
+                      className="px-3 py-1 rounded-lg border border-[#EFF6D5]/12 bg-[#191724]/55 text-xs font-mono text-[#EFF6D5]"
                     >
                       {tech}
                     </span>
@@ -122,12 +122,12 @@ export default function ProjectModal({ project, onClose }) {
               </div>
 
               {/* Actions */}
-              <div className="mt-8 pt-5 border-t border-[#F5EBD4]/10 flex flex-wrap items-center justify-between gap-4">
+              <div className="mt-8 pt-5 border-t border-[#EFF6D5]/12 flex flex-wrap items-center justify-between gap-4">
                 <a
                   href={project.githubUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-[#DEB67C] to-[#b98d4e] px-5 py-2.5 text-sm font-semibold text-[#1a1410] hover:brightness-105 transition-all"
+                  className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-[#65A5B6] to-[#95C7A8] px-5 py-2.5 text-sm font-semibold text-[#191724] hover:brightness-105 transition-all"
                 >
                   <GitHubIcon className="w-4 h-4" />
                   <span>
@@ -139,7 +139,7 @@ export default function ProjectModal({ project, onClose }) {
                 <button
                   type="button"
                   onClick={onClose}
-                  className="rounded-xl border border-[#F5EBD4]/15 bg-[#614E3E]/45 px-4 py-2.5 text-sm font-medium text-[#dfd3bc] hover:bg-[#614E3E]/75 hover:text-[#F5EBD4] transition-colors"
+                  className="rounded-xl border border-[#EFF6D5]/15 bg-[#433F5B]/70 px-4 py-2.5 text-sm font-medium text-[#d5ddc1] hover:bg-[#433F5B] hover:text-[#EFF6D5] transition-colors"
                 >
                   Close
                 </button>

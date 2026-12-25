@@ -10,8 +10,8 @@
   }
 
   body {
-    background-color: #1a1410;
-    color: #F5EBD4;
+    background-color: #191724;
+    color: #EFF6D5;
     font-family: 'Inter', system-ui, -apple-system, sans-serif;
     overflow-x: hidden;
   }
@@ -22,45 +22,45 @@
   }
 
   ::-webkit-scrollbar-track {
-    background: #1a1410;
+    background: #191724;
   }
 
   ::-webkit-scrollbar-thumb {
-    background: #614E3E;
+    background: #433F5B;
     border-radius: 9999px;
   }
 
   ::-webkit-scrollbar-thumb:hover {
-    background: #9A8168;
+    background: #65A5B6;
   }
 }
 
 @layer utilities {
   .bg-grid-pattern {
-    background-image: linear-gradient(to right, rgba(245, 235, 212, 0.045) 1px, transparent 1px),
-      linear-gradient(to bottom, rgba(245, 235, 212, 0.045) 1px, transparent 1px);
+    background-image: linear-gradient(to right, rgba(239, 246, 213, 0.045) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(239, 246, 213, 0.045) 1px, transparent 1px);
     background-size: 48px 48px;
   }
 
   .glass-panel {
-    background: linear-gradient(145deg, rgba(97, 78, 62, 0.28), rgba(34, 26, 20, 0.92));
+    background: linear-gradient(145deg, rgba(67, 63, 91, 0.56), rgba(31, 29, 44, 0.90));
     backdrop-filter: blur(16px);
     -webkit-backdrop-filter: blur(16px);
-    border: 1px solid rgba(222, 182, 124, 0.16);
+    border: 1px solid rgba(101, 165, 182, 0.22);
     box-shadow:
-      inset 0 1px 0 0 rgba(245, 235, 212, 0.08),
-      0 20px 50px -20px rgba(10, 7, 5, 0.85);
+      inset 0 1px 0 0 rgba(239, 246, 213, 0.09),
+      0 20px 50px -20px rgba(12, 10, 20, 0.85);
   }
 
   .text-gradient {
-    background: linear-gradient(135deg, #F5EBD4 0%, #edd9b7 48%, #DEB67C 100%);
+    background: linear-gradient(135deg, #EFF6D5 0%, #95C7A8 50%, #65A5B6 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
   }
 
   .text-gradient-accent {
-    background: linear-gradient(120deg, #DEB67C 0%, #F5EBD4 50%, #9A8168 100%);
+    background: linear-gradient(120deg, #65A5B6 0%, #95C7A8 52%, #EFF6D5 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;

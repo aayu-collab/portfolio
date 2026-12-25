@@ -9,30 +9,27 @@ export default {
         mono: ['JetBrains Mono', 'Fira Code', 'monospace'],
       },
       colors: {
-        void: '#1a1410',
-        obsidian: '#282019',
-        surface: '#3a2d23',
-        umber: '#614E3E',
-        mocha: {
-          DEFAULT: '#9A8168',
-          light: '#b99f84',
-          soft: '#cbb6a0',
+        void: '#191724',
+        obsidian: '#272436',
+        twilight: '#433F5B',
+        teal: {
+          coastal: '#65A5B6',
+          soft: '#86bcc9',
         },
-        amber: {
-          warm: '#DEB67C',
-          light: '#edd9b7',
-          deep: '#b98d4e',
+        mint: {
+          sage: '#95C7A8',
+          light: '#b4dac2',
         },
-        cream: {
-          DEFAULT: '#F5EBD4',
-          muted: '#dfd3bc',
-          subtle: '#b1a08d',
+        butter: {
+          DEFAULT: '#EFF6D5',
+          muted: '#d5ddc1',
+          subtle: '#9ea69c',
         },
       },
       backgroundImage: {
         'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
         'hero-glow':
-          'radial-gradient(ellipse 80% 50% at 50% -20%, rgba(154, 129, 104, 0.28), rgba(222, 182, 124, 0.16) 45%, transparent 75%)',
+          'radial-gradient(ellipse 80% 50% at 50% -20%, rgba(101, 165, 182, 0.28), rgba(149, 199, 168, 0.16) 45%, transparent 75%)',
       },
       animation: {
         'pulse-slow': 'pulse 6s cubic-bezier(0.4, 0, 0.6, 1) infinite',

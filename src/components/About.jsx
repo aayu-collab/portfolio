@@ -28,28 +28,28 @@ export default function About() {
             className="lg:col-span-7 min-w-0"
           >
             <SpotlightCard className="p-6 sm:p-8 lg:p-10">
-              <div className="space-y-5 text-base sm:text-[17px] text-[#dfd3bc] leading-relaxed">
+              <div className="space-y-5 text-base sm:text-[17px] text-[#d5ddc1] leading-relaxed">
                 {ABOUT_CONTENT.paragraphs.map((paragraph, idx) => (
                   <p key={idx}>{paragraph}</p>
                 ))}
               </div>
 
-              <div className="mt-8 pt-6 border-t border-[#F5EBD4]/10 flex flex-wrap items-center justify-between gap-4">
+              <div className="mt-8 pt-6 border-t border-[#EFF6D5]/12 flex flex-wrap items-center justify-between gap-4">
                 <div className="flex flex-wrap gap-2.5">
-                  <span className="px-3 py-1 rounded-full text-xs font-mono bg-[#614E3E]/60 border border-[#DEB67C]/35 text-[#F5EBD4]">
+                  <span className="px-3 py-1 rounded-full text-xs font-mono bg-[#433F5B]/80 border border-[#65A5B6]/40 text-[#EFF6D5]">
                     Software Development
                   </span>
-                  <span className="px-3 py-1 rounded-full text-xs font-mono bg-[#9A8168]/25 border border-[#9A8168]/45 text-[#edd9b7]">
+                  <span className="px-3 py-1 rounded-full text-xs font-mono bg-[#65A5B6]/20 border border-[#65A5B6]/40 text-[#EFF6D5]">
                     AI &amp; Machine Learning
                   </span>
-                  <span className="px-3 py-1 rounded-full text-xs font-mono bg-[#DEB67C]/15 border border-[#DEB67C]/35 text-[#DEB67C]">
+                  <span className="px-3 py-1 rounded-full text-xs font-mono bg-[#95C7A8]/20 border border-[#95C7A8]/45 text-[#95C7A8]">
                     Open Source (GSSoC &apos;25)
                   </span>
                 </div>
 
                 <a
                   href="#contact"
-                  className="inline-flex items-center gap-1.5 text-sm font-medium text-[#DEB67C] hover:text-[#F5EBD4] transition-colors"
+                  className="inline-flex items-center gap-1.5 text-sm font-medium text-[#95C7A8] hover:text-[#EFF6D5] transition-colors"
                 >
                   <span>Let&apos;s connect</span>
                   <ArrowUpRight className="w-4 h-4" />
@@ -64,8 +64,8 @@ export default function About() {
               const Icon = PILLAR_ICONS[index % PILLAR_ICONS.length];
               const spotlight =
                 pillar.accent === 'blue'
-                  ? 'rgba(154, 129, 104, 0.22)'
-                  : 'rgba(222, 182, 124, 0.16)';
+                  ? 'rgba(149, 199, 168, 0.22)'
+                  : 'rgba(101, 165, 182, 0.22)';
 
               return (
                 <motion.div
@@ -77,14 +77,14 @@ export default function About() {
                 >
                   <SpotlightCard spotlightColor={spotlight} className="p-5 sm:p-6">
                     <div className="flex items-start gap-4">
-                      <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[#614E3E] to-[#3a2d23] border border-[#DEB67C]/35">
-                        <Icon className="w-5 h-5 text-[#DEB67C]" />
+                      <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[#433F5B] to-[#272436] border border-[#65A5B6]/45">
+                        <Icon className="w-5 h-5 text-[#95C7A8]" />
                       </div>
                       <div>
-                        <h3 className="font-display text-lg font-semibold text-[#F5EBD4]">
+                        <h3 className="font-display text-lg font-semibold text-[#EFF6D5]">
                           {pillar.title}
                         </h3>
-                        <p className="mt-1.5 text-sm text-[#dfd3bc] leading-relaxed">
+                        <p className="mt-1.5 text-sm text-[#d5ddc1] leading-relaxed">
                           {pillar.description}
                         </p>
                       </div>
