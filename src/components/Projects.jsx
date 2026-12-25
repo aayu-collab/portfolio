@@ -46,10 +46,10 @@ export default function Projects() {
                   role="tab"
                   aria-selected={active}
                   onClick={() => setSelectedCategory(category)}
-                  className={`relative px-4 py-2 text-xs sm:text-sm font-medium rounded-xl border transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-400 ${
+                  className={`relative px-4 py-2 text-xs sm:text-sm font-medium rounded-xl border transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C4AF81] ${
                     active
-                      ? 'text-white border-violet-400/50 bg-violet-500/20 shadow-[0_0_20px_-6px_rgba(139,92,246,0.6)]'
-                      : 'text-slate-400 border-white/10 bg-white/[0.03] hover:text-slate-100 hover:border-white/20'
+                      ? 'text-[#0b1913] font-semibold border-[#C4AF81] bg-[#C4AF81] shadow-[0_0_20px_-6px_rgba(196,175,129,0.6)]'
+                      : 'text-[#cdc7b5] border-[#F3EFE2]/15 bg-[#183428]/55 hover:text-[#F3EFE2] hover:border-[#C4AF81]/40'
                   }`}
                 >
                   {category}
@@ -82,7 +82,7 @@ export default function Projects() {
                 viewport={{ once: true, amount: 0.12 }}
                 transition={{ duration: 0.45, delay: index * 0.08 }}
                 whileHover={{ y: -5 }}
-                className={`group relative flex flex-col rounded-2xl glass-panel border border-white/10 transition-colors duration-300 overflow-hidden ${project.borderAccent} ${spanClass}`}
+                className={`group relative flex flex-col rounded-2xl glass-panel border border-[#F3EFE2]/10 transition-colors duration-300 overflow-hidden ${project.borderAccent} ${spanClass}`}
               >
                 {/* Hover Top Ambient Gradient */}
                 <div
@@ -105,20 +105,20 @@ export default function Projects() {
                       {project.category}
                     </span>
 
-                    <span className="text-[11px] font-mono text-slate-500">
+                    <span className="text-[11px] font-mono text-[#96998a]">
                       0{PROJECTS.findIndex((p) => p.id === project.id) + 1}
                     </span>
                   </div>
 
-                  <h3 className="font-display text-xl sm:text-2xl font-bold text-white group-hover:text-sky-200 transition-colors">
+                  <h3 className="font-display text-xl sm:text-2xl font-bold text-[#F3EFE2] group-hover:text-[#C4AF81] transition-colors">
                     {project.name}
                   </h3>
 
-                  <p className="mt-1 text-xs sm:text-sm font-medium text-violet-300/90">
+                  <p className="mt-1 text-xs sm:text-sm font-medium text-[#99ab87]">
                     {project.title}
                   </p>
 
-                  <p className="mt-3 text-sm text-slate-400 leading-relaxed flex-1">
+                  <p className="mt-3 text-sm text-[#cdc7b5] leading-relaxed flex-1">
                     {project.description}
                   </p>
 
@@ -127,7 +127,7 @@ export default function Projects() {
                     {project.techStack.map((tech) => (
                       <span
                         key={tech}
-                        className="px-2.5 py-1 rounded-lg border border-white/10 bg-white/[0.04] text-[11px] font-mono text-slate-300"
+                        className="px-2.5 py-1 rounded-lg border border-[#F3EFE2]/10 bg-[#0b1913]/50 text-[11px] font-mono text-[#ddd0b0]"
                       >
                         {tech}
                       </span>
@@ -135,12 +135,12 @@ export default function Projects() {
                   </div>
 
                   {/* Card Footer Actions */}
-                  <div className="mt-6 pt-4 border-t border-white/10 flex items-center justify-between gap-3">
+                  <div className="mt-6 pt-4 border-t border-[#F3EFE2]/10 flex items-center justify-between gap-3">
                     <a
                       href={project.githubUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/[0.04] px-3.5 py-2 text-xs font-medium text-slate-200 hover:border-sky-400/50 hover:bg-sky-500/10 hover:text-white transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400"
+                      className="inline-flex items-center gap-2 rounded-xl border border-[#F3EFE2]/15 bg-[#0b1913]/50 px-3.5 py-2 text-xs font-medium text-[#F3EFE2] hover:border-[#C4AF81]/60 hover:bg-[#C4AF81]/15 transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C4AF81]"
                     >
                       <GitHubIcon className="w-3.5 h-3.5" />
                       <span>GitHub</span>
@@ -150,7 +150,7 @@ export default function Projects() {
                     <button
                       type="button"
                       onClick={() => setActiveProject(project)}
-                      className="inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-medium text-violet-300 hover:text-white hover:bg-violet-500/15 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-400"
+                      className="inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-medium text-[#C4AF81] hover:text-[#F3EFE2] hover:bg-[#C4AF81]/15 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C4AF81]"
                     >
                       <Eye className="w-3.5 h-3.5" />
                       <span>Project Details</span>

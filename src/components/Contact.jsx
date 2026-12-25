@@ -141,45 +141,45 @@ export default function Contact() {
             className="lg:col-span-5 min-w-0 space-y-6"
           >
             <SpotlightCard className="p-6 sm:p-8">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-500/10 border border-sky-400/25 text-xs font-mono text-sky-300 mb-5">
-                <Sparkles className="w-3.5 h-3.5" />
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#748563]/20 border border-[#99ab87]/35 text-xs font-mono text-[#b7c7a7] mb-5">
+                <Sparkles className="w-3.5 h-3.5 text-[#C4AF81]" />
                 <span>Open to Opportunities</span>
               </div>
 
-              <h3 className="font-display text-2xl font-bold text-white">
+              <h3 className="font-display text-2xl font-bold text-[#F3EFE2]">
                 Reach Out Anytime
               </h3>
-              <p className="mt-3 text-sm sm:text-base text-slate-400 leading-relaxed">
+              <p className="mt-3 text-sm sm:text-base text-[#cdc7b5] leading-relaxed">
                 Whether you&apos;re a recruiter looking for a driven CSE intern, a
                 fellow developer interested in collaborating on AI/ML or full-stack
                 projects, or just want to say hello—feel free to drop a message.
               </p>
 
-              <div className="mt-6 space-y-4 pt-6 border-t border-white/10">
-                <div className="flex items-center gap-3.5 text-sm text-slate-300">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-violet-500/15 border border-violet-400/25 text-violet-300">
+              <div className="mt-6 space-y-4 pt-6 border-t border-[#F3EFE2]/10">
+                <div className="flex items-center gap-3.5 text-sm text-[#F3EFE2]">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#C4AF81]/15 border border-[#C4AF81]/30 text-[#C4AF81]">
                     <MapPin className="w-4 h-4" />
                   </div>
                   <div>
-                    <span className="block text-xs font-mono text-slate-500">
+                    <span className="block text-xs font-mono text-[#96998a]">
                       Location
                     </span>
                     <span>{PERSONAL_INFO.location} &bull; IMSEC, AKTU</span>
                   </div>
                 </div>
 
-                <div className="flex items-center justify-between gap-3 text-sm text-slate-300">
+                <div className="flex items-center justify-between gap-3 text-sm text-[#F3EFE2]">
                   <div className="flex items-center gap-3.5 min-w-0">
-                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-sky-500/15 border border-sky-400/25 text-sky-300">
+                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#748563]/20 border border-[#748563]/35 text-[#99ab87]">
                       <Mail className="w-4 h-4" />
                     </div>
                     <div className="min-w-0">
-                      <span className="block text-xs font-mono text-slate-500">
+                      <span className="block text-xs font-mono text-[#96998a]">
                         Direct Email
                       </span>
                       <a
                         href={`mailto:${PERSONAL_INFO.email}`}
-                        className="block truncate text-slate-200 hover:text-sky-300 transition-colors"
+                        className="block truncate text-[#F3EFE2] hover:text-[#C4AF81] transition-colors"
                       >
                         {PERSONAL_INFO.email}
                       </a>
@@ -189,11 +189,11 @@ export default function Contact() {
                     type="button"
                     onClick={handleCopyEmail}
                     aria-label="Copy email address"
-                    className="inline-flex shrink-0 items-center gap-1.5 rounded-lg border border-white/10 bg-white/[0.04] px-2.5 py-1.5 text-xs font-mono text-slate-300 hover:border-sky-400/40 hover:text-white transition-colors"
+                    className="inline-flex shrink-0 items-center gap-1.5 rounded-lg border border-[#F3EFE2]/15 bg-[#0b1913]/50 px-2.5 py-1.5 text-xs font-mono text-[#cdc7b5] hover:border-[#C4AF81]/50 hover:text-[#F3EFE2] transition-colors"
                   >
                     {copied ? (
                       <>
-                        <Check className="w-3.5 h-3.5 text-emerald-400" />
+                        <Check className="w-3.5 h-3.5 text-[#99ab87]" />
                         <span>Copied</span>
                       </>
                     ) : (
@@ -207,8 +207,8 @@ export default function Contact() {
               </div>
 
               {/* Quick Social Buttons */}
-              <div className="mt-8 pt-6 border-t border-white/10">
-                <span className="block text-xs font-mono uppercase tracking-wider text-slate-500 mb-3">
+              <div className="mt-8 pt-6 border-t border-[#F3EFE2]/10">
+                <span className="block text-xs font-mono uppercase tracking-wider text-[#96998a] mb-3">
                   Social &amp; Coding Profiles
                 </span>
                 <div className="flex flex-wrap gap-2.5">
@@ -216,27 +216,27 @@ export default function Contact() {
                     href={PERSONAL_INFO.profiles.linkedin}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/[0.04] px-3.5 py-2 text-xs font-medium text-slate-200 hover:border-sky-400/40 hover:bg-sky-500/10 transition-colors"
+                    className="inline-flex items-center gap-2 rounded-xl border border-[#F3EFE2]/15 bg-[#0b1913]/45 px-3.5 py-2 text-xs font-medium text-[#F3EFE2] hover:border-[#C4AF81]/50 hover:bg-[#C4AF81]/10 transition-colors"
                   >
-                    <LinkedInIcon className="w-4 h-4 text-sky-300" />
+                    <LinkedInIcon className="w-4 h-4 text-[#C4AF81]" />
                     <span>LinkedIn</span>
                   </a>
                   <a
                     href={PERSONAL_INFO.profiles.github}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/[0.04] px-3.5 py-2 text-xs font-medium text-slate-200 hover:border-violet-400/40 hover:bg-violet-500/10 transition-colors"
+                    className="inline-flex items-center gap-2 rounded-xl border border-[#F3EFE2]/15 bg-[#0b1913]/45 px-3.5 py-2 text-xs font-medium text-[#F3EFE2] hover:border-[#99ab87]/50 hover:bg-[#748563]/15 transition-colors"
                   >
-                    <GitHubIcon className="w-4 h-4 text-violet-300" />
+                    <GitHubIcon className="w-4 h-4 text-[#99ab87]" />
                     <span>GitHub</span>
                   </a>
                   <a
                     href={PERSONAL_INFO.profiles.leetcode}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/[0.04] px-3.5 py-2 text-xs font-medium text-slate-200 hover:border-purple-400/40 hover:bg-purple-500/10 transition-colors"
+                    className="inline-flex items-center gap-2 rounded-xl border border-[#F3EFE2]/15 bg-[#0b1913]/45 px-3.5 py-2 text-xs font-medium text-[#F3EFE2] hover:border-[#C4AF81]/50 hover:bg-[#C4AF81]/10 transition-colors"
                   >
-                    <LeetCodeIcon className="w-4 h-4 text-purple-300" />
+                    <LeetCodeIcon className="w-4 h-4 text-[#ddd0b0]" />
                     <span>LeetCode</span>
                   </a>
                 </div>
@@ -258,7 +258,7 @@ export default function Contact() {
                   <div>
                     <label
                       htmlFor="contact-name"
-                      className="block text-xs font-mono uppercase tracking-wider text-slate-300 mb-2"
+                      className="block text-xs font-mono uppercase tracking-wider text-[#cdc7b5] mb-2"
                     >
                       Name
                     </label>
@@ -271,10 +271,10 @@ export default function Contact() {
                       placeholder="Your full name"
                       autoComplete="name"
                       aria-invalid={Boolean(errors.name)}
-                      className={`w-full rounded-xl border bg-white/[0.03] px-4 py-3 text-sm text-white placeholder:text-slate-500 focus:outline-none focus:ring-2 transition-all ${
+                      className={`w-full rounded-xl border bg-[#0b1913]/55 px-4 py-3 text-sm text-[#F3EFE2] placeholder:text-[#96998a]/70 focus:outline-none focus:ring-2 transition-all ${
                         errors.name
                           ? 'border-rose-500/60 focus:ring-rose-500/40'
-                          : 'border-white/10 focus:border-violet-400/60 focus:ring-violet-500/30'
+                          : 'border-[#F3EFE2]/15 focus:border-[#C4AF81]/70 focus:ring-[#C4AF81]/30'
                       }`}
                     />
                     {errors.name && (
@@ -285,7 +285,7 @@ export default function Contact() {
                   <div>
                     <label
                       htmlFor="contact-email"
-                      className="block text-xs font-mono uppercase tracking-wider text-slate-300 mb-2"
+                      className="block text-xs font-mono uppercase tracking-wider text-[#cdc7b5] mb-2"
                     >
                       Email
                     </label>
@@ -298,10 +298,10 @@ export default function Contact() {
                       placeholder="you@example.com"
                       autoComplete="email"
                       aria-invalid={Boolean(errors.email)}
-                      className={`w-full rounded-xl border bg-white/[0.03] px-4 py-3 text-sm text-white placeholder:text-slate-500 focus:outline-none focus:ring-2 transition-all ${
+                      className={`w-full rounded-xl border bg-[#0b1913]/55 px-4 py-3 text-sm text-[#F3EFE2] placeholder:text-[#96998a]/70 focus:outline-none focus:ring-2 transition-all ${
                         errors.email
                           ? 'border-rose-500/60 focus:ring-rose-500/40'
-                          : 'border-white/10 focus:border-violet-400/60 focus:ring-violet-500/30'
+                          : 'border-[#F3EFE2]/15 focus:border-[#C4AF81]/70 focus:ring-[#C4AF81]/30'
                       }`}
                     />
                     {errors.email && (
@@ -313,7 +313,7 @@ export default function Contact() {
                 <div>
                   <label
                     htmlFor="contact-subject"
-                    className="block text-xs font-mono uppercase tracking-wider text-slate-300 mb-2"
+                    className="block text-xs font-mono uppercase tracking-wider text-[#cdc7b5] mb-2"
                   >
                     Subject
                   </label>
@@ -325,10 +325,10 @@ export default function Contact() {
                     onChange={handleChange}
                     placeholder="Internship opportunity / Project collaboration"
                     aria-invalid={Boolean(errors.subject)}
-                    className={`w-full rounded-xl border bg-white/[0.03] px-4 py-3 text-sm text-white placeholder:text-slate-500 focus:outline-none focus:ring-2 transition-all ${
+                    className={`w-full rounded-xl border bg-[#0b1913]/55 px-4 py-3 text-sm text-[#F3EFE2] placeholder:text-[#96998a]/70 focus:outline-none focus:ring-2 transition-all ${
                       errors.subject
                         ? 'border-rose-500/60 focus:ring-rose-500/40'
-                        : 'border-white/10 focus:border-violet-400/60 focus:ring-violet-500/30'
+                        : 'border-[#F3EFE2]/15 focus:border-[#C4AF81]/70 focus:ring-[#C4AF81]/30'
                     }`}
                   />
                   {errors.subject && (
@@ -339,7 +339,7 @@ export default function Contact() {
                 <div>
                   <label
                     htmlFor="contact-message"
-                    className="block text-xs font-mono uppercase tracking-wider text-slate-300 mb-2"
+                    className="block text-xs font-mono uppercase tracking-wider text-[#cdc7b5] mb-2"
                   >
                     Message
                   </label>
@@ -351,10 +351,10 @@ export default function Contact() {
                     onChange={handleChange}
                     placeholder="Tell me about the role, project, or idea you'd like to discuss..."
                     aria-invalid={Boolean(errors.message)}
-                    className={`w-full rounded-xl border bg-white/[0.03] px-4 py-3 text-sm text-white placeholder:text-slate-500 focus:outline-none focus:ring-2 transition-all resize-y ${
+                    className={`w-full rounded-xl border bg-[#0b1913]/55 px-4 py-3 text-sm text-[#F3EFE2] placeholder:text-[#96998a]/70 focus:outline-none focus:ring-2 transition-all resize-y ${
                       errors.message
                         ? 'border-rose-500/60 focus:ring-rose-500/40'
-                        : 'border-white/10 focus:border-violet-400/60 focus:ring-violet-500/30'
+                        : 'border-[#F3EFE2]/15 focus:border-[#C4AF81]/70 focus:ring-[#C4AF81]/30'
                     }`}
                   />
                   {errors.message && (
@@ -366,9 +366,9 @@ export default function Contact() {
                 {status.type === 'success' && (
                   <div
                     role="status"
-                    className="flex items-start gap-3 rounded-xl border border-emerald-500/30 bg-emerald-500/10 p-4 text-sm text-emerald-200"
+                    className="flex items-start gap-3 rounded-xl border border-[#99ab87]/40 bg-[#748563]/20 p-4 text-sm text-[#F3EFE2]"
                   >
-                    <CheckCircle2 className="w-5 h-5 text-emerald-400 shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-5 h-5 text-[#99ab87] shrink-0 mt-0.5" />
                     <span>{status.message}</span>
                   </div>
                 )}
@@ -386,7 +386,7 @@ export default function Contact() {
                 <button
                   type="submit"
                   disabled={isSending}
-                  className="inline-flex w-full sm:w-auto items-center justify-center gap-2.5 rounded-xl bg-gradient-to-r from-violet-600 via-purple-600 to-sky-600 px-7 py-3.5 text-sm font-semibold text-white shadow-[0_0_28px_-6px_rgba(124,58,237,0.6)] hover:brightness-110 disabled:opacity-60 disabled:cursor-not-allowed transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400"
+                  className="inline-flex w-full sm:w-auto items-center justify-center gap-2.5 rounded-xl bg-gradient-to-r from-[#C4AF81] via-[#d3bf92] to-[#9A7E3B] px-7 py-3.5 text-sm font-semibold text-[#0b1913] shadow-[0_0_28px_-6px_rgba(196,175,129,0.55)] hover:brightness-105 disabled:opacity-60 disabled:cursor-not-allowed transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F3EFE2]"
                 >
                   {isSending ? (
                     <>

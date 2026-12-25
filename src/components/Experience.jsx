@@ -14,16 +14,16 @@ const EXP_ICONS = {
 
 const EXP_ACCENTS = {
   purple: {
-    iconWrap: 'bg-purple-500/15 border-purple-400/30 text-purple-300',
-    spotlight: 'rgba(168, 85, 247, 0.16)',
+    iconWrap: 'bg-[#C4AF81]/15 border-[#C4AF81]/35 text-[#C4AF81]',
+    spotlight: 'rgba(196, 175, 129, 0.16)',
   },
   blue: {
-    iconWrap: 'bg-sky-500/15 border-sky-400/30 text-sky-300',
-    spotlight: 'rgba(56, 189, 248, 0.16)',
+    iconWrap: 'bg-[#748563]/20 border-[#748563]/40 text-[#b7c7a7]',
+    spotlight: 'rgba(116, 133, 99, 0.2)',
   },
   violet: {
-    iconWrap: 'bg-violet-500/15 border-violet-400/30 text-violet-300',
-    spotlight: 'rgba(124, 58, 237, 0.16)',
+    iconWrap: 'bg-[#F3EFE2]/10 border-[#F3EFE2]/25 text-[#F3EFE2]',
+    spotlight: 'rgba(243, 239, 226, 0.12)',
   },
 };
 
@@ -53,7 +53,7 @@ export default function Experience() {
               >
                 <SpotlightCard
                   spotlightColor={style.spotlight}
-                  className="h-full p-6 sm:p-7 flex flex-col justify-between hover:border-white/20"
+                  className="h-full p-6 sm:p-7 flex flex-col justify-between hover:border-[#C4AF81]/35"
                 >
                   <div>
                     <div className="flex items-center justify-between gap-3 mb-5">
@@ -62,28 +62,28 @@ export default function Experience() {
                       >
                         <Icon className="w-5 h-5" />
                       </div>
-                      <span className="px-2.5 py-1 rounded-full text-[11px] font-mono border border-white/10 bg-white/[0.03] text-slate-300">
+                      <span className="px-2.5 py-1 rounded-full text-[11px] font-mono border border-[#F3EFE2]/15 bg-[#0b1913]/45 text-[#cdc7b5]">
                         {exp.type}
                       </span>
                     </div>
 
-                    <h3 className="font-display text-lg sm:text-xl font-bold text-white leading-snug">
+                    <h3 className="font-display text-lg sm:text-xl font-bold text-[#F3EFE2] leading-snug">
                       {exp.organization}
                     </h3>
-                    <p className="mt-1 text-sm font-medium text-sky-300">
+                    <p className="mt-1 text-sm font-medium text-[#C4AF81]">
                       {exp.role}
                     </p>
 
-                    <p className="mt-4 text-sm text-slate-400 leading-relaxed">
+                    <p className="mt-4 text-sm text-[#cdc7b5] leading-relaxed">
                       {exp.description}
                     </p>
                   </div>
 
-                  <div className="mt-6 pt-4 border-t border-white/10 flex flex-wrap gap-2">
+                  <div className="mt-6 pt-4 border-t border-[#F3EFE2]/10 flex flex-wrap gap-2">
                     {exp.tags.map((tag) => (
                       <span
                         key={tag}
-                        className="px-2.5 py-1 rounded-lg border border-white/10 bg-white/[0.03] text-[11px] font-mono text-slate-300"
+                        className="px-2.5 py-1 rounded-lg border border-[#F3EFE2]/10 bg-[#0b1913]/45 text-[11px] font-mono text-[#ddd0b0]"
                       >
                         {tag}
                       </span>

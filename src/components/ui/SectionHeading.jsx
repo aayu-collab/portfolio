@@ -20,17 +20,17 @@ export default function SectionHeading({
       className={`flex flex-col max-w-3xl mb-12 md:mb-16 ${alignClasses}`}
     >
       {eyebrow && (
-        <span className="inline-flex items-center gap-2 px-3.5 py-1 mb-4 text-xs font-mono uppercase tracking-widest rounded-full border border-violet-500/30 bg-violet-500/10 text-violet-300">
-          <span className="w-1.5 h-1.5 rounded-full bg-sky-400 animate-pulse" />
+        <span className="inline-flex items-center gap-2 px-3.5 py-1 mb-4 text-xs font-mono uppercase tracking-widest rounded-full border border-[#C4AF81]/35 bg-[#183428]/70 text-[#C4AF81]">
+          <span className="w-1.5 h-1.5 rounded-full bg-[#99ab87] animate-pulse" />
           {eyebrow}
         </span>
       )}
-      <h2 className="font-display text-3xl sm:text-4xl lg:text-[2.75rem] font-bold tracking-tight text-white leading-tight">
+      <h2 className="font-display text-3xl sm:text-4xl lg:text-[2.75rem] font-bold tracking-tight text-[#F3EFE2] leading-tight">
         {title}{' '}
         {highlight && <span className="text-gradient-accent">{highlight}</span>}
       </h2>
       {subtitle && (
-        <p className="mt-4 text-base sm:text-lg text-slate-400 leading-relaxed">
+        <p className="mt-4 text-base sm:text-lg text-[#cdc7b5] leading-relaxed">
           {subtitle}
         </p>
       )}

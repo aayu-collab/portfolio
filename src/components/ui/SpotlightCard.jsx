@@ -3,7 +3,7 @@ import React, { useRef, useState } from 'react';
 export default function SpotlightCard({
   children,
   className = '',
-  spotlightColor = 'rgba(139, 92, 246, 0.16)',
+  spotlightColor = 'rgba(196, 175, 129, 0.16)',
 }) {
   const cardRef = useRef(null);
   const [coords, setCoords] = useState({ x: 0, y: 0 });

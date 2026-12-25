@@ -6,19 +6,19 @@ export default function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="relative border-t border-white/10 bg-[#040509] py-12">
+    <footer className="relative border-t border-[#F3EFE2]/10 bg-[#08130e] py-12">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           {/* Brand */}
           <div className="flex items-center gap-3">
-            <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-violet-600/30 to-sky-500/20 border border-violet-400/30 font-display text-sm font-bold text-white">
+            <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-[#C4AF81]/25 to-[#748563]/20 border border-[#C4AF81]/40 font-display text-sm font-bold text-[#F3EFE2]">
               {PERSONAL_INFO.initials}
             </span>
             <div>
-              <span className="font-display text-sm font-semibold text-white">
+              <span className="font-display text-sm font-semibold text-[#F3EFE2]">
                 {PERSONAL_INFO.name}
               </span>
-              <p className="text-xs text-slate-400">
+              <p className="text-xs text-[#96998a]">
                 Computer Science Engineering &bull; Software Developer &bull; AI/ML Enthusiast
               </p>
             </div>
@@ -30,7 +30,7 @@ export default function Footer() {
               <a
                 key={link.id}
                 href={`#${link.id}`}
-                className="text-xs font-medium text-slate-400 hover:text-white transition-colors"
+                className="text-xs font-medium text-[#cdc7b5] hover:text-[#C4AF81] transition-colors"
               >
                 {link.label}
               </a>
@@ -44,7 +44,7 @@ export default function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="GitHub"
-              className="flex h-9 w-9 items-center justify-center rounded-xl border border-white/10 bg-white/[0.03] text-slate-300 hover:text-white hover:border-violet-400/40 transition-colors"
+              className="flex h-9 w-9 items-center justify-center rounded-xl border border-[#F3EFE2]/15 bg-[#183428]/60 text-[#cdc7b5] hover:text-[#F3EFE2] hover:border-[#C4AF81]/50 transition-colors"
             >
               <GitHubIcon className="w-4 h-4" />
             </a>
@@ -53,7 +53,7 @@ export default function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn"
-              className="flex h-9 w-9 items-center justify-center rounded-xl border border-white/10 bg-white/[0.03] text-slate-300 hover:text-white hover:border-sky-400/40 transition-colors"
+              className="flex h-9 w-9 items-center justify-center rounded-xl border border-[#F3EFE2]/15 bg-[#183428]/60 text-[#cdc7b5] hover:text-[#F3EFE2] hover:border-[#C4AF81]/50 transition-colors"
             >
               <LinkedInIcon className="w-4 h-4" />
             </a>
@@ -62,14 +62,14 @@ export default function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LeetCode"
-              className="flex h-9 w-9 items-center justify-center rounded-xl border border-white/10 bg-white/[0.03] text-slate-300 hover:text-white hover:border-purple-400/40 transition-colors"
+              className="flex h-9 w-9 items-center justify-center rounded-xl border border-[#F3EFE2]/15 bg-[#183428]/60 text-[#cdc7b5] hover:text-[#F3EFE2] hover:border-[#99ab87]/50 transition-colors"
             >
               <LeetCodeIcon className="w-4 h-4" />
             </a>
           </div>
         </div>
 
-        <div className="mt-8 pt-6 border-t border-white/[0.06] flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+        <div className="mt-8 pt-6 border-t border-[#F3EFE2]/[0.08] flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#96998a]">
           <p>&copy; {year} {PERSONAL_INFO.name}. All rights reserved.</p>
           <p className="font-mono">
             Built with React, Tailwind CSS &amp; Framer Motion
