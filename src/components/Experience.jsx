@@ -14,16 +14,16 @@ const EXP_ICONS = {
 
 const EXP_ACCENTS = {
   purple: {
-    iconWrap: 'bg-[#C4AF81]/15 border-[#C4AF81]/35 text-[#C4AF81]',
-    spotlight: 'rgba(196, 175, 129, 0.16)',
+    iconWrap: 'bg-[#DEB67C]/15 border-[#DEB67C]/40 text-[#DEB67C]',
+    spotlight: 'rgba(222, 182, 124, 0.16)',
   },
   blue: {
-    iconWrap: 'bg-[#748563]/20 border-[#748563]/40 text-[#b7c7a7]',
-    spotlight: 'rgba(116, 133, 99, 0.2)',
+    iconWrap: 'bg-[#9A8168]/25 border-[#9A8168]/50 text-[#edd9b7]',
+    spotlight: 'rgba(154, 129, 104, 0.22)',
   },
   violet: {
-    iconWrap: 'bg-[#F3EFE2]/10 border-[#F3EFE2]/25 text-[#F3EFE2]',
-    spotlight: 'rgba(243, 239, 226, 0.12)',
+    iconWrap: 'bg-[#614E3E]/65 border-[#F5EBD4]/25 text-[#F5EBD4]',
+    spotlight: 'rgba(245, 235, 212, 0.12)',
   },
 };
 
@@ -53,7 +53,7 @@ export default function Experience() {
               >
                 <SpotlightCard
                   spotlightColor={style.spotlight}
-                  className="h-full p-6 sm:p-7 flex flex-col justify-between hover:border-[#C4AF81]/35"
+                  className="h-full p-6 sm:p-7 flex flex-col justify-between hover:border-[#DEB67C]/40"
                 >
                   <div>
                     <div className="flex items-center justify-between gap-3 mb-5">
@@ -62,28 +62,28 @@ export default function Experience() {
                       >
                         <Icon className="w-5 h-5" />
                       </div>
-                      <span className="px-2.5 py-1 rounded-full text-[11px] font-mono border border-[#F3EFE2]/15 bg-[#0b1913]/45 text-[#cdc7b5]">
+                      <span className="px-2.5 py-1 rounded-full text-[11px] font-mono border border-[#F5EBD4]/15 bg-[#614E3E]/40 text-[#dfd3bc]">
                         {exp.type}
                       </span>
                     </div>
 
-                    <h3 className="font-display text-lg sm:text-xl font-bold text-[#F3EFE2] leading-snug">
+                    <h3 className="font-display text-lg sm:text-xl font-bold text-[#F5EBD4] leading-snug">
                       {exp.organization}
                     </h3>
-                    <p className="mt-1 text-sm font-medium text-[#C4AF81]">
+                    <p className="mt-1 text-sm font-medium text-[#DEB67C]">
                       {exp.role}
                     </p>
 
-                    <p className="mt-4 text-sm text-[#cdc7b5] leading-relaxed">
+                    <p className="mt-4 text-sm text-[#dfd3bc] leading-relaxed">
                       {exp.description}
                     </p>
                   </div>
 
-                  <div className="mt-6 pt-4 border-t border-[#F3EFE2]/10 flex flex-wrap gap-2">
+                  <div className="mt-6 pt-4 border-t border-[#F5EBD4]/10 flex flex-wrap gap-2">
                     {exp.tags.map((tag) => (
                       <span
                         key={tag}
-                        className="px-2.5 py-1 rounded-lg border border-[#F3EFE2]/10 bg-[#0b1913]/45 text-[11px] font-mono text-[#ddd0b0]"
+                        className="px-2.5 py-1 rounded-lg border border-[#F5EBD4]/12 bg-[#1a1410]/50 text-[11px] font-mono text-[#edd9b7]"
                       >
                         {tag}
                       </span>

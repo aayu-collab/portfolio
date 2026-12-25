@@ -6,19 +6,19 @@ export default function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="relative border-t border-[#F3EFE2]/10 bg-[#08130e] py-12">
+    <footer className="relative border-t border-[#F5EBD4]/12 bg-[#140f0c] py-12">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           {/* Brand */}
           <div className="flex items-center gap-3">
-            <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-[#C4AF81]/25 to-[#748563]/20 border border-[#C4AF81]/40 font-display text-sm font-bold text-[#F3EFE2]">
+            <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-[#DEB67C]/25 to-[#614E3E]/60 border border-[#DEB67C]/40 font-display text-sm font-bold text-[#F5EBD4]">
               {PERSONAL_INFO.initials}
             </span>
             <div>
-              <span className="font-display text-sm font-semibold text-[#F3EFE2]">
+              <span className="font-display text-sm font-semibold text-[#F5EBD4]">
                 {PERSONAL_INFO.name}
               </span>
-              <p className="text-xs text-[#96998a]">
+              <p className="text-xs text-[#b1a08d]">
                 Computer Science Engineering &bull; Software Developer &bull; AI/ML Enthusiast
               </p>
             </div>
@@ -30,7 +30,7 @@ export default function Footer() {
               <a
                 key={link.id}
                 href={`#${link.id}`}
-                className="text-xs font-medium text-[#cdc7b5] hover:text-[#C4AF81] transition-colors"
+                className="text-xs font-medium text-[#dfd3bc] hover:text-[#DEB67C] transition-colors"
               >
                 {link.label}
               </a>
@@ -44,7 +44,7 @@ export default function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="GitHub"
-              className="flex h-9 w-9 items-center justify-center rounded-xl border border-[#F3EFE2]/15 bg-[#183428]/60 text-[#cdc7b5] hover:text-[#F3EFE2] hover:border-[#C4AF81]/50 transition-colors"
+              className="flex h-9 w-9 items-center justify-center rounded-xl border border-[#F5EBD4]/15 bg-[#614E3E]/40 text-[#dfd3bc] hover:text-[#F5EBD4] hover:border-[#DEB67C]/55 transition-colors"
             >
               <GitHubIcon className="w-4 h-4" />
             </a>
@@ -53,7 +53,7 @@ export default function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn"
-              className="flex h-9 w-9 items-center justify-center rounded-xl border border-[#F3EFE2]/15 bg-[#183428]/60 text-[#cdc7b5] hover:text-[#F3EFE2] hover:border-[#C4AF81]/50 transition-colors"
+              className="flex h-9 w-9 items-center justify-center rounded-xl border border-[#F5EBD4]/15 bg-[#614E3E]/40 text-[#dfd3bc] hover:text-[#F5EBD4] hover:border-[#DEB67C]/55 transition-colors"
             >
               <LinkedInIcon className="w-4 h-4" />
             </a>
@@ -62,14 +62,14 @@ export default function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LeetCode"
-              className="flex h-9 w-9 items-center justify-center rounded-xl border border-[#F3EFE2]/15 bg-[#183428]/60 text-[#cdc7b5] hover:text-[#F3EFE2] hover:border-[#99ab87]/50 transition-colors"
+              className="flex h-9 w-9 items-center justify-center rounded-xl border border-[#F5EBD4]/15 bg-[#614E3E]/40 text-[#dfd3bc] hover:text-[#F5EBD4] hover:border-[#9A8168]/65 transition-colors"
             >
               <LeetCodeIcon className="w-4 h-4" />
             </a>
           </div>
         </div>
 
-        <div className="mt-8 pt-6 border-t border-[#F3EFE2]/[0.08] flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#96998a]">
+        <div className="mt-8 pt-6 border-t border-[#F5EBD4]/[0.08] flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#b1a08d]">
           <p>&copy; {year} {PERSONAL_INFO.name}. All rights reserved.</p>
           <p className="font-mono">
             Built with React, Tailwind CSS &amp; Framer Motion

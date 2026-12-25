@@ -38,7 +38,7 @@ export default function Navbar({ activeSection }) {
       {/* Scroll progress indicator */}
       <motion.div
         style={{ scaleX }}
-        className="h-[2px] origin-left bg-gradient-to-r from-[#748563] via-[#C4AF81] to-[#F3EFE2]"
+        className="h-[2px] origin-left bg-gradient-to-r from-[#9A8168] via-[#DEB67C] to-[#F5EBD4]"
       />
 
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-3">
@@ -46,23 +46,23 @@ export default function Navbar({ activeSection }) {
           aria-label="Primary Navigation"
           className={`flex items-center justify-between rounded-2xl px-4 sm:px-6 py-3 transition-all duration-300 ${
             isScrolled
-              ? 'bg-[#12281f]/90 backdrop-blur-xl border border-[#F3EFE2]/15 shadow-[0_12px_40px_-12px_rgba(4,10,7,0.85)]'
-              : 'bg-[#12281f]/65 backdrop-blur-md border border-[#F3EFE2]/[0.08]'
+              ? 'bg-[#282019]/92 backdrop-blur-xl border border-[#DEB67C]/20 shadow-[0_12px_40px_-12px_rgba(10,7,5,0.9)]'
+              : 'bg-[#282019]/70 backdrop-blur-md border border-[#F5EBD4]/10'
           }`}
         >
           {/* Brand Logo */}
           <a
             href="#hero"
-            className="group flex items-center gap-2.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C4AF81] rounded-lg"
+            className="group flex items-center gap-2.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#DEB67C] rounded-lg"
           >
-            <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-[#C4AF81]/25 to-[#748563]/20 border border-[#C4AF81]/40 font-display text-sm font-bold text-[#F3EFE2] group-hover:border-[#C4AF81]/80 transition-colors">
+            <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-[#DEB67C]/25 to-[#614E3E]/60 border border-[#DEB67C]/45 font-display text-sm font-bold text-[#F5EBD4] group-hover:border-[#DEB67C] transition-colors">
               {PERSONAL_INFO.initials}
             </span>
             <div className="hidden sm:block">
-              <span className="font-display text-sm font-semibold tracking-tight text-[#F3EFE2]">
+              <span className="font-display text-sm font-semibold tracking-tight text-[#F5EBD4]">
                 {PERSONAL_INFO.name}
               </span>
-              <span className="block text-[11px] font-mono text-[#96998a] leading-none mt-0.5">
+              <span className="block text-[11px] font-mono text-[#b1a08d] leading-none mt-0.5">
                 SWE &bull; AI/ML
               </span>
             </div>
@@ -77,15 +77,15 @@ export default function Navbar({ activeSection }) {
                   <a
                     href={`#${link.id}`}
                     aria-current={isActive ? 'location' : undefined}
-                    className={`relative px-3.5 py-2 text-sm font-medium transition-colors rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C4AF81] ${
-                      isActive ? 'text-[#F3EFE2]' : 'text-[#cdc7b5] hover:text-[#F3EFE2]'
+                    className={`relative px-3.5 py-2 text-sm font-medium transition-colors rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-[#DEB67C] ${
+                      isActive ? 'text-[#F5EBD4]' : 'text-[#dfd3bc] hover:text-[#F5EBD4]'
                     }`}
                   >
                     {isActive && (
                       <motion.span
                         layoutId="nav-active-pill"
                         transition={{ type: 'spring', stiffness: 360, damping: 32 }}
-                        className="absolute inset-0 rounded-lg bg-[#F3EFE2]/[0.09] border border-[#C4AF81]/30"
+                        className="absolute inset-0 rounded-lg bg-[#614E3E]/55 border border-[#DEB67C]/40"
                       />
                     )}
                     <span className="relative z-10">{link.label}</span>
@@ -100,9 +100,9 @@ export default function Navbar({ activeSection }) {
             <a
               href={PERSONAL_INFO.resumeUrl}
               download={PERSONAL_INFO.resumeFilename}
-              className="hidden sm:inline-flex items-center gap-2 rounded-xl border border-[#C4AF81]/40 bg-[#C4AF81]/15 px-3.5 py-2 text-xs font-medium text-[#F3EFE2] hover:bg-[#C4AF81]/25 hover:border-[#C4AF81]/70 transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C4AF81]"
+              className="hidden sm:inline-flex items-center gap-2 rounded-xl border border-[#DEB67C]/45 bg-[#614E3E]/45 px-3.5 py-2 text-xs font-medium text-[#F5EBD4] hover:bg-[#614E3E]/75 hover:border-[#DEB67C] transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-[#DEB67C]"
             >
-              <Download className="w-3.5 h-3.5 text-[#C4AF81]" />
+              <Download className="w-3.5 h-3.5 text-[#DEB67C]" />
               <span>Resume</span>
             </a>
 
@@ -111,7 +111,7 @@ export default function Navbar({ activeSection }) {
               onClick={() => setMobileOpen((prev) => !prev)}
               aria-expanded={mobileOpen}
               aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
-              className="lg:hidden inline-flex items-center justify-center rounded-xl border border-[#F3EFE2]/15 bg-[#F3EFE2]/[0.05] p-2 text-[#F3EFE2] hover:bg-[#F3EFE2]/[0.1] transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C4AF81]"
+              className="lg:hidden inline-flex items-center justify-center rounded-xl border border-[#F5EBD4]/15 bg-[#614E3E]/35 p-2 text-[#F5EBD4] hover:bg-[#614E3E]/60 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#DEB67C]"
             >
               {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
             </button>
@@ -126,7 +126,7 @@ export default function Navbar({ activeSection }) {
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: -12, scale: 0.98 }}
               transition={{ duration: 0.2 }}
-              className="lg:hidden mt-2 rounded-2xl bg-[#12281f]/95 backdrop-blur-xl border border-[#F3EFE2]/15 p-4 shadow-2xl"
+              className="lg:hidden mt-2 rounded-2xl bg-[#282019]/95 backdrop-blur-xl border border-[#DEB67C]/20 p-4 shadow-2xl"
             >
               <ul className="flex flex-col gap-1">
                 {NAV_LINKS.map((link) => {
@@ -138,25 +138,25 @@ export default function Navbar({ activeSection }) {
                         onClick={handleNavClick}
                         className={`flex items-center justify-between rounded-xl px-4 py-2.5 text-sm font-medium transition-colors ${
                           isActive
-                            ? 'bg-[#C4AF81]/15 text-[#F3EFE2] border border-[#C4AF81]/35'
-                            : 'text-[#cdc7b5] hover:bg-[#F3EFE2]/[0.06] hover:text-[#F3EFE2]'
+                            ? 'bg-[#614E3E]/60 text-[#F5EBD4] border border-[#DEB67C]/40'
+                            : 'text-[#dfd3bc] hover:bg-[#614E3E]/30 hover:text-[#F5EBD4]'
                         }`}
                       >
                         <span>{link.label}</span>
                         {isActive && (
-                          <span className="w-1.5 h-1.5 rounded-full bg-[#C4AF81]" />
+                          <span className="w-1.5 h-1.5 rounded-full bg-[#DEB67C]" />
                         )}
                       </a>
                     </li>
                   );
                 })}
               </ul>
-              <div className="mt-3 pt-3 border-t border-[#F3EFE2]/10">
+              <div className="mt-3 pt-3 border-t border-[#F5EBD4]/10">
                 <a
                   href={PERSONAL_INFO.resumeUrl}
                   download={PERSONAL_INFO.resumeFilename}
                   onClick={handleNavClick}
-                  className="flex items-center justify-center gap-2 w-full rounded-xl bg-gradient-to-r from-[#C4AF81] to-[#9A7E3B] px-4 py-2.5 text-sm font-semibold text-[#0b1913] shadow-lg shadow-black/30"
+                  className="flex items-center justify-center gap-2 w-full rounded-xl bg-gradient-to-r from-[#DEB67C] to-[#b98d4e] px-4 py-2.5 text-sm font-semibold text-[#1a1410] shadow-lg shadow-black/30"
                 >
                   <Download className="w-4 h-4" />
                   <span>Download Resume</span>

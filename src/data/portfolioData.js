@@ -172,9 +172,9 @@ export const PROJECTS = [
     ],
     githubUrl: GITHUB_REPOS_PLACEHOLDER,
     isPlaceholderRepo: true,
-    accent: 'from-[#C4AF81]/20 via-[#748563]/10 to-[#183428]/30',
-    borderAccent: 'group-hover:border-[#C4AF81]/50',
-    badgeColor: 'text-[#ddd0b0] border-[#C4AF81]/35 bg-[#C4AF81]/10',
+    accent: 'from-[#DEB67C]/20 via-[#9A8168]/12 to-[#614E3E]/30',
+    borderAccent: 'group-hover:border-[#DEB67C]/55',
+    badgeColor: 'text-[#F5EBD4] border-[#DEB67C]/40 bg-[#614E3E]/55',
     visualType: 'aerotwin',
   },
   {
@@ -192,9 +192,9 @@ export const PROJECTS = [
     techStack: ['Flutter', 'Node.js', 'MongoDB', 'Google Maps API', 'APIs'],
     githubUrl: GITHUB_REPOS_PLACEHOLDER,
     isPlaceholderRepo: true,
-    accent: 'from-[#748563]/25 via-[#183428]/15 to-[#C4AF81]/15',
-    borderAccent: 'group-hover:border-[#99ab87]/55',
-    badgeColor: 'text-[#b7c7a7] border-[#748563]/40 bg-[#748563]/15',
+    accent: 'from-[#9A8168]/25 via-[#614E3E]/20 to-[#DEB67C]/15',
+    borderAccent: 'group-hover:border-[#9A8168]/65',
+    badgeColor: 'text-[#edd9b7] border-[#9A8168]/45 bg-[#9A8168]/20',
     visualType: 'safeher',
   },
   {
@@ -220,9 +220,9 @@ export const PROJECTS = [
     ],
     githubUrl: GITHUB_REPOS_PLACEHOLDER,
     isPlaceholderRepo: true,
-    accent: 'from-[#9A7E3B]/20 via-[#748563]/10 to-[#183428]/30',
-    borderAccent: 'group-hover:border-[#C4AF81]/50',
-    badgeColor: 'text-[#ddd0b0] border-[#C4AF81]/35 bg-[#C4AF81]/10',
+    accent: 'from-[#DEB67C]/20 via-[#614E3E]/20 to-[#9A8168]/20',
+    borderAccent: 'group-hover:border-[#DEB67C]/55',
+    badgeColor: 'text-[#F5EBD4] border-[#DEB67C]/40 bg-[#614E3E]/55',
     visualType: 'docuquiz',
   },
   {
@@ -249,9 +249,9 @@ export const PROJECTS = [
     ],
     githubUrl: GITHUB_REPOS_PLACEHOLDER,
     isPlaceholderRepo: true,
-    accent: 'from-[#748563]/25 via-[#C4AF81]/10 to-[#183428]/30',
-    borderAccent: 'group-hover:border-[#99ab87]/55',
-    badgeColor: 'text-[#b7c7a7] border-[#748563]/40 bg-[#748563]/15',
+    accent: 'from-[#9A8168]/25 via-[#DEB67C]/12 to-[#614E3E]/25',
+    borderAccent: 'group-hover:border-[#9A8168]/65',
+    badgeColor: 'text-[#edd9b7] border-[#9A8168]/45 bg-[#9A8168]/20',
     visualType: 'signbridge',
   },
   {
@@ -269,9 +269,9 @@ export const PROJECTS = [
     techStack: ['Python', 'Gemini API', 'MongoDB'],
     githubUrl: GITHUB_REPOS_PLACEHOLDER,
     isPlaceholderRepo: true,
-    accent: 'from-[#C4AF81]/20 via-[#9A7E3B]/10 to-[#183428]/30',
-    borderAccent: 'group-hover:border-[#C4AF81]/50',
-    badgeColor: 'text-[#ddd0b0] border-[#C4AF81]/35 bg-[#C4AF81]/10',
+    accent: 'from-[#DEB67C]/22 via-[#614E3E]/20 to-[#9A8168]/18',
+    borderAccent: 'group-hover:border-[#DEB67C]/55',
+    badgeColor: 'text-[#F5EBD4] border-[#DEB67C]/40 bg-[#614E3E]/55',
     visualType: 'noteflow',
   },
 ];
@@ -376,8 +376,8 @@ export const CODING_PROFILES = [
     description:
       "Explore my software engineering repositories, AI/ML prototypes, and open-source contributions from GSSoC '25.",
     cta: 'Visit GitHub Profile',
-    accent: 'from-[#183428]/90 to-[#0e2119]/95 border-[#C4AF81]/25 hover:border-[#C4AF81]/55',
-    iconColor: 'text-[#C4AF81]',
+    accent: 'from-[#614E3E]/60 to-[#221a14]/95 border-[#DEB67C]/30 hover:border-[#DEB67C]/65',
+    iconColor: 'text-[#DEB67C]',
   },
   {
     id: 'leetcode',
@@ -388,8 +388,8 @@ export const CODING_PROFILES = [
     description:
       'Tracking my continuous practice across arrays, trees, graphs, dynamic programming, and core problem-solving patterns.',
     cta: 'View LeetCode Profile',
-    accent: 'from-[#183428]/90 to-[#0e2119]/95 border-[#748563]/35 hover:border-[#99ab87]/60',
-    iconColor: 'text-[#99ab87]',
+    accent: 'from-[#614E3E]/60 to-[#221a14]/95 border-[#9A8168]/40 hover:border-[#DEB67C]/60',
+    iconColor: 'text-[#cbb6a0]',
   },
   {
     id: 'linkedin',
@@ -400,7 +400,7 @@ export const CODING_PROFILES = [
     description:
       'Connect with me for software engineering internships, project collaborations, and technical discussions.',
     cta: 'Connect on LinkedIn',
-    accent: 'from-[#183428]/90 to-[#0e2119]/95 border-[#C4AF81]/25 hover:border-[#C4AF81]/55',
-    iconColor: 'text-[#F3EFE2]',
+    accent: 'from-[#614E3E]/60 to-[#221a14]/95 border-[#F5EBD4]/20 hover:border-[#DEB67C]/65',
+    iconColor: 'text-[#F5EBD4]',
   },
 ];

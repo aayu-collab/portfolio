@@ -24,19 +24,19 @@ const CATEGORY_ICONS = {
 
 const ACCENT_STYLES = {
   purple: {
-    badge: 'bg-[#C4AF81]/15 border-[#C4AF81]/35 text-[#C4AF81]',
-    chipHover: 'hover:border-[#C4AF81]/55 hover:bg-[#C4AF81]/10',
-    spotlight: 'rgba(196, 175, 129, 0.16)',
+    badge: 'bg-[#DEB67C]/15 border-[#DEB67C]/40 text-[#DEB67C]',
+    chipHover: 'hover:border-[#DEB67C]/60 hover:bg-[#614E3E]/45',
+    spotlight: 'rgba(222, 182, 124, 0.16)',
   },
   blue: {
-    badge: 'bg-[#748563]/20 border-[#748563]/40 text-[#b7c7a7]',
-    chipHover: 'hover:border-[#99ab87]/55 hover:bg-[#748563]/15',
-    spotlight: 'rgba(116, 133, 99, 0.2)',
+    badge: 'bg-[#9A8168]/25 border-[#9A8168]/50 text-[#edd9b7]',
+    chipHover: 'hover:border-[#9A8168]/65 hover:bg-[#9A8168]/20',
+    spotlight: 'rgba(154, 129, 104, 0.22)',
   },
   violet: {
-    badge: 'bg-[#F3EFE2]/10 border-[#F3EFE2]/25 text-[#F3EFE2]',
-    chipHover: 'hover:border-[#C4AF81]/50 hover:bg-[#F3EFE2]/10',
-    spotlight: 'rgba(243, 239, 226, 0.12)',
+    badge: 'bg-[#614E3E]/65 border-[#F5EBD4]/25 text-[#F5EBD4]',
+    chipHover: 'hover:border-[#DEB67C]/55 hover:bg-[#614E3E]/50',
+    spotlight: 'rgba(245, 235, 212, 0.12)',
   },
 };
 
@@ -45,7 +45,7 @@ export default function Skills() {
     <section id="skills" className="relative py-24 sm:py-28">
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 top-1/2 -translate-y-1/2 h-96 bg-gradient-to-r from-[#748563]/10 via-[#C4AF81]/10 to-[#183428]/20 blur-3xl"
+        className="pointer-events-none absolute inset-x-0 top-1/2 -translate-y-1/2 h-96 bg-gradient-to-r from-[#614E3E]/20 via-[#DEB67C]/10 to-[#9A8168]/15 blur-3xl"
       />
 
       <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -78,7 +78,7 @@ export default function Skills() {
               >
                 <SpotlightCard
                   spotlightColor={style.spotlight}
-                  className="h-full p-6 sm:p-7 hover:border-[#C4AF81]/35"
+                  className="h-full p-6 sm:p-7 hover:border-[#DEB67C]/40"
                 >
                   <div className="flex items-start justify-between gap-4 mb-6">
                     <div className="flex items-center gap-3.5">
@@ -88,10 +88,10 @@ export default function Skills() {
                         <Icon className="w-5 h-5" />
                       </div>
                       <div>
-                        <h3 className="font-display text-lg font-semibold text-[#F3EFE2]">
+                        <h3 className="font-display text-lg font-semibold text-[#F5EBD4]">
                           {category.title}
                         </h3>
-                        <p className="text-xs text-[#96998a] mt-0.5">
+                        <p className="text-xs text-[#b1a08d] mt-0.5">
                           {category.subtitle}
                         </p>
                       </div>
@@ -102,13 +102,13 @@ export default function Skills() {
                     {category.skills.map((skill) => (
                       <div
                         key={skill.name}
-                        className={`group/skill flex items-center gap-2 rounded-xl border border-[#F3EFE2]/10 bg-[#0b1913]/45 px-3.5 py-2 transition-all duration-200 ${style.chipHover}`}
+                        className={`group/skill flex items-center gap-2 rounded-xl border border-[#F5EBD4]/12 bg-[#1a1410]/55 px-3.5 py-2 transition-all duration-200 ${style.chipHover}`}
                       >
-                        <span className="w-1.5 h-1.5 rounded-full bg-gradient-to-r from-[#C4AF81] to-[#748563]" />
-                        <span className="text-sm font-medium text-[#F3EFE2]">
+                        <span className="w-1.5 h-1.5 rounded-full bg-gradient-to-r from-[#DEB67C] to-[#9A8168]" />
+                        <span className="text-sm font-medium text-[#F5EBD4]">
                           {skill.name}
                         </span>
-                        <span className="hidden sm:inline text-[11px] font-mono text-[#96998a] group-hover/skill:text-[#cdc7b5] transition-colors">
+                        <span className="hidden sm:inline text-[11px] font-mono text-[#b1a08d] group-hover/skill:text-[#dfd3bc] transition-colors">
                           &bull; {skill.tag}
                         </span>
                       </div>

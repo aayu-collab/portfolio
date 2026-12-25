@@ -20,7 +20,7 @@ export default function Education() {
           {/* Vertical Timeline Spine */}
           <div
             aria-hidden="true"
-            className="absolute left-2.5 sm:left-4 top-2 bottom-2 w-px bg-gradient-to-b from-[#C4AF81] via-[#748563]/70 to-transparent"
+            className="absolute left-2.5 sm:left-4 top-2 bottom-2 w-px bg-gradient-to-b from-[#DEB67C] via-[#9A8168]/70 to-transparent"
           />
 
           <div className="space-y-8">
@@ -38,68 +38,68 @@ export default function Education() {
                   {/* Timeline Node */}
                   <div
                     aria-hidden="true"
-                    className="absolute -left-[22px] sm:-left-[33px] top-6 flex h-5 w-5 items-center justify-center rounded-full bg-[#0b1913] border-2 border-[#C4AF81] shadow-[0_0_16px_rgba(196,175,129,0.6)]"
+                    className="absolute -left-[22px] sm:-left-[33px] top-6 flex h-5 w-5 items-center justify-center rounded-full bg-[#1a1410] border-2 border-[#DEB67C] shadow-[0_0_16px_rgba(222,182,124,0.6)]"
                   >
-                    <span className="h-2 w-2 rounded-full bg-[#99ab87]" />
+                    <span className="h-2 w-2 rounded-full bg-[#F5EBD4]" />
                   </div>
 
                   <SpotlightCard
                     spotlightColor={
                       index === 0
-                        ? 'rgba(196, 175, 129, 0.16)'
-                        : 'rgba(116, 133, 99, 0.2)'
+                        ? 'rgba(222, 182, 124, 0.16)'
+                        : 'rgba(154, 129, 104, 0.2)'
                     }
-                    className="p-6 sm:p-8 hover:border-[#C4AF81]/35"
+                    className="p-6 sm:p-8 hover:border-[#DEB67C]/40"
                   >
                     <div className="flex flex-col md:flex-row md:items-start justify-between gap-4">
                       <div className="flex items-start gap-4">
-                        <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[#C4AF81]/20 to-[#748563]/20 border border-[#F3EFE2]/15">
-                          <Icon className="w-6 h-6 text-[#C4AF81]" />
+                        <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[#614E3E] to-[#3a2d23] border border-[#DEB67C]/35">
+                          <Icon className="w-6 h-6 text-[#DEB67C]" />
                         </div>
                         <div>
                           <div className="flex flex-wrap items-center gap-2.5">
-                            <h3 className="font-display text-xl sm:text-2xl font-bold text-[#F3EFE2]">
+                            <h3 className="font-display text-xl sm:text-2xl font-bold text-[#F5EBD4]">
                               {edu.degree}
                             </h3>
-                            <span className="px-2.5 py-0.5 text-[11px] font-mono rounded-full border border-[#C4AF81]/35 bg-[#C4AF81]/15 text-[#ddd0b0]">
+                            <span className="px-2.5 py-0.5 text-[11px] font-mono rounded-full border border-[#DEB67C]/40 bg-[#614E3E]/60 text-[#F5EBD4]">
                               {edu.status}
                             </span>
                           </div>
-                          <p className="mt-1 text-sm sm:text-base font-medium text-[#99ab87]">
+                          <p className="mt-1 text-sm sm:text-base font-medium text-[#DEB67C]">
                             {edu.field}
                           </p>
-                          <p className="mt-0.5 text-sm text-[#F3EFE2]/90 font-medium">
+                          <p className="mt-0.5 text-sm text-[#dfd3bc] font-medium">
                             {edu.institution}
                           </p>
                         </div>
                       </div>
 
-                      <div className="inline-flex items-center gap-2 self-start rounded-xl border border-[#F3EFE2]/15 bg-[#0b1913]/45 px-3.5 py-1.5 text-xs font-mono text-[#cdc7b5]">
-                        <Calendar className="w-3.5 h-3.5 text-[#C4AF81]" />
+                      <div className="inline-flex items-center gap-2 self-start rounded-xl border border-[#F5EBD4]/15 bg-[#614E3E]/40 px-3.5 py-1.5 text-xs font-mono text-[#dfd3bc]">
+                        <Calendar className="w-3.5 h-3.5 text-[#DEB67C]" />
                         <span>{edu.period}</span>
                       </div>
                     </div>
 
-                    <p className="mt-4 text-sm sm:text-base text-[#cdc7b5] leading-relaxed">
+                    <p className="mt-4 text-sm sm:text-base text-[#dfd3bc] leading-relaxed">
                       {edu.summary}
                     </p>
 
                     {/* Semester CGPA Breakdown */}
                     {edu.semesters && (
-                      <div className="mt-6 pt-5 border-t border-[#F3EFE2]/10">
-                        <h4 className="text-xs font-mono uppercase tracking-wider text-[#96998a] mb-3">
+                      <div className="mt-6 pt-5 border-t border-[#F5EBD4]/10">
+                        <h4 className="text-xs font-mono uppercase tracking-wider text-[#b1a08d] mb-3">
                           Academic Performance (CGPA)
                         </h4>
                         <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
                           {edu.semesters.map((sem) => (
                             <div
                               key={sem.label}
-                              className="rounded-xl border border-[#F3EFE2]/10 bg-[#0b1913]/45 px-4 py-3 hover:border-[#C4AF81]/45 transition-colors"
+                              className="rounded-xl border border-[#F5EBD4]/12 bg-[#1a1410]/50 px-4 py-3 hover:border-[#DEB67C]/50 transition-colors"
                             >
-                              <span className="block text-[11px] font-mono text-[#96998a]">
+                              <span className="block text-[11px] font-mono text-[#b1a08d]">
                                 {sem.label}
                               </span>
-                              <span className="mt-1 block font-display text-lg font-bold text-[#F3EFE2]">
+                              <span className="mt-1 block font-display text-lg font-bold text-[#F5EBD4]">
                                 {sem.value}
                               </span>
                             </div>
@@ -110,14 +110,14 @@ export default function Education() {
 
                     {/* Class 12 / 10 Highlight */}
                     {edu.highlightStat && (
-                      <div className="mt-6 pt-5 border-t border-[#F3EFE2]/10 flex flex-wrap items-center gap-4">
-                        <div className="inline-flex items-center gap-3 rounded-xl border border-[#C4AF81]/30 bg-[#C4AF81]/10 px-4 py-2.5">
-                          <Award className="w-4 h-4 text-[#C4AF81]" />
+                      <div className="mt-6 pt-5 border-t border-[#F5EBD4]/10 flex flex-wrap items-center gap-4">
+                        <div className="inline-flex items-center gap-3 rounded-xl border border-[#DEB67C]/35 bg-[#614E3E]/45 px-4 py-2.5">
+                          <Award className="w-4 h-4 text-[#DEB67C]" />
                           <div>
-                            <span className="block text-[11px] font-mono text-[#cdc7b5]">
+                            <span className="block text-[11px] font-mono text-[#dfd3bc]">
                               {edu.highlightStat.label}
                             </span>
-                            <span className="font-display text-lg font-bold text-[#F3EFE2]">
+                            <span className="font-display text-lg font-bold text-[#F5EBD4]">
                               {edu.highlightStat.value}
                             </span>
                           </div>
