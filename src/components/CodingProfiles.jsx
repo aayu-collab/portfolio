@@ -13,16 +13,17 @@ const PROFILE_ICONS = {
 
 export default function CodingProfiles() {
   return (
-    <section id="profiles" className="relative py-24 sm:py-28">
+    <section id="profiles" className="relative py-14 sm:py-16">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <SectionHeading
-          eyebrow="Coding Profiles"
-          title="Where I Code &"
-          highlight="Connect"
-          subtitle="Follow my repositories, algorithmic problem-solving journey, and professional updates."
-        />
+        <div className="[&>div]:mb-7 sm:[&>div]:mb-8">
+          <SectionHeading
+            eyebrow="Coding Profiles"
+            title="Where I Code &"
+            highlight="Connect"
+          />
+        </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
           {CODING_PROFILES.map((profile, index) => {
             const Icon = PROFILE_ICONS[profile.id] || GitHubIcon;
 
@@ -32,44 +33,35 @@ export default function CodingProfiles() {
                 href={profile.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                initial={{ opacity: 0, y: 24 }}
+                initial={{ opacity: 0, y: 16 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
-                transition={{ duration: 0.45, delay: index * 0.1 }}
-                whileHover={{ y: -5 }}
-                className={`group relative overflow-hidden rounded-2xl border bg-gradient-to-br p-6 sm:p-7 backdrop-blur-md transition-all duration-300 flex flex-col justify-between focus:outline-none focus-visible:ring-2 focus-visible:ring-[#DEB67C] ${profile.accent}`}
+                transition={{ duration: 0.4, delay: index * 0.08 }}
+                whileHover={{ y: -3 }}
+                className={`group relative overflow-hidden rounded-2xl border bg-gradient-to-br p-4 sm:p-5 backdrop-blur-md transition-all duration-300 flex items-center justify-between gap-4 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#DEB67C] ${profile.accent}`}
               >
-                <div>
-                  <div className="flex items-center justify-between gap-4 mb-6">
-                    <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#1a1410]/45 border border-[#F5EBD4]/15 group-hover:scale-105 transition-transform">
-                      <Icon className={`w-6 h-6 ${profile.iconColor}`} />
-                    </div>
-                    <span className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#F5EBD4]/15 bg-[#1a1410]/40 text-[#dfd3bc] group-hover:bg-[#DEB67C]/25 group-hover:text-[#F5EBD4] transition-colors">
-                      <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-                    </span>
+                <div className="flex items-center gap-3.5 min-w-0">
+                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#1a1410]/45 border border-[#F5EBD4]/15 group-hover:scale-105 transition-transform">
+                    <Icon className={`w-5 h-5 ${profile.iconColor}`} />
                   </div>
-
-                  <span className="text-[11px] font-mono uppercase tracking-wider text-[#b1a08d]">
-                    {profile.role}
-                  </span>
-                  <h3 className="mt-1 font-display text-2xl font-bold text-[#F5EBD4]">
-                    {profile.name}
-                  </h3>
-                  <p className="mt-0.5 text-sm font-mono text-[#DEB67C]">
-                    {profile.handle}
-                  </p>
-
-                  <p className="mt-4 text-sm text-[#dfd3bc] leading-relaxed">
-                    {profile.description}
-                  </p>
+                  <div className="min-w-0">
+                    <div className="flex items-center gap-2">
+                      <h3 className="font-display text-lg font-bold text-[#F5EBD4]">
+                        {profile.name}
+                      </h3>
+                      <span className="text-xs font-mono text-[#DEB67C] truncate">
+                        {profile.handle}
+                      </span>
+                    </div>
+                    <p className="text-xs text-[#dfd3bc] truncate mt-0.5">
+                      {profile.role}
+                    </p>
+                  </div>
                 </div>
 
-                <div className="mt-6 pt-4 border-t border-[#F5EBD4]/10 flex items-center justify-between text-xs font-semibold text-[#F5EBD4]">
-                  <span>{profile.cta}</span>
-                  <span className="font-mono text-[#b1a08d] group-hover:text-[#DEB67C] transition-colors">
-                    &rarr;
-                  </span>
-                </div>
+                <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-[#F5EBD4]/15 bg-[#1a1410]/40 text-[#dfd3bc] group-hover:bg-[#DEB67C]/25 group-hover:text-[#F5EBD4] transition-colors">
+                  <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                </span>
               </motion.a>
             );
           })}

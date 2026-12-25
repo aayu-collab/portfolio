@@ -1,78 +1,11 @@
 import React, { useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import {
-  ArrowRight,
-  Download,
-  Sparkles,
-  Terminal,
-  Code2,
-  Cpu,
-} from 'lucide-react';
+import { ArrowRight, Download, Sparkles, MapPin } from 'lucide-react';
 import { PERSONAL_INFO } from '../data/portfolioData';
 import { GitHubIcon, LeetCodeIcon, LinkedInIcon } from './ui/BrandIcons';
 
-const CONSOLE_TABS = [
-  {
-    id: 'profile',
-    label: 'developer.js',
-    icon: Terminal,
-    lines: [
-      { key: 'name', value: '"Ayushi Rai"', color: 'text-[#F5EBD4]' },
-      { key: 'degree', value: '"B.Tech CSE @ IMSEC, AKTU"', color: 'text-[#DEB67C]' },
-      {
-        key: 'roles',
-        value: '["Software Developer", "AI/ML Enthusiast"]',
-        color: 'text-[#cbb6a0]',
-      },
-      {
-        key: 'openSource',
-        value: '"GSSoC \'25 Contributor"',
-        color: 'text-[#edd9b7]',
-      },
-      {
-        key: 'mindset',
-        value: '"Build practical, impactful products"',
-        color: 'text-[#b99f84]',
-      },
-    ],
-  },
-  {
-    id: 'stack',
-    label: 'stack.json',
-    icon: Code2,
-    lines: [
-      { key: 'languages', value: '["C++", "Python", "JavaScript"]', color: 'text-[#F5EBD4]' },
-      {
-        key: 'frontend',
-        value: '["React.js", "Tailwind CSS", "HTML", "CSS"]',
-        color: 'text-[#DEB67C]',
-      },
-      { key: 'backend', value: '["Node.js", "Express.js", "Flask"]', color: 'text-[#cbb6a0]' },
-      { key: 'databases', value: '["MongoDB", "SQLite"]', color: 'text-[#edd9b7]' },
-      {
-        key: 'ai_ml',
-        value: '["TensorFlow/Keras", "OpenCV", "Streamlit"]',
-        color: 'text-[#b99f84]',
-      },
-    ],
-  },
-  {
-    id: 'focus',
-    label: 'projects.md',
-    icon: Cpu,
-    lines: [
-      { key: 'AeroTwin', value: '"UAV Engine Digital Twin & RUL"', color: 'text-[#DEB67C]' },
-      { key: 'SafeHer', value: '"Women Safety SOS + AI Assistant"', color: 'text-[#cbb6a0]' },
-      { key: 'DocuQuiz', value: '"PDF Summarizer & Quiz Engine"', color: 'text-[#F5EBD4]' },
-      { key: 'SignBridge', value: '"Indian Sign Language ML Platform"', color: 'text-[#edd9b7]' },
-      { key: 'NoteFlow', value: '"Gemini PDF Flowchart Generator"', color: 'text-[#b99f84]' },
-    ],
-  },
-];
-
 export default function Hero() {
   const [interestIndex, setInterestIndex] = useState(0);
-  const [activeTab, setActiveTab] = useState('profile');
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -80,8 +13,6 @@ export default function Hero() {
     }, 3000);
     return () => clearInterval(interval);
   }, []);
-
-  const currentTab = CONSOLE_TABS.find((t) => t.id === activeTab) || CONSOLE_TABS[0];
 
   const socialItems = [
     {
@@ -104,7 +35,7 @@ export default function Hero() {
   return (
     <section
       id="hero"
-      className="relative min-h-screen flex items-center pt-28 pb-20 lg:pt-32 lg:pb-24 overflow-hidden"
+      className="relative min-h-[88vh] flex items-center pt-28 pb-16 lg:pt-32 lg:pb-20 overflow-hidden"
     >
       {/* Ambient Background Layers */}
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-grid-pattern opacity-75" />
@@ -119,7 +50,7 @@ export default function Hero() {
       />
 
       <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 w-full">
-        <div className="grid lg:grid-cols-12 gap-10 lg:gap-10 items-center">
+        <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           {/* Left Column */}
           <div className="lg:col-span-7 min-w-0 flex flex-col items-start">
             <motion.div
@@ -247,132 +178,52 @@ export default function Hero() {
             </motion.div>
           </div>
 
-          {/* Right Column: Prominent Portrait + Interactive Developer Console */}
+          {/* Right Column: Prominent Profile Portrait Card */}
           <motion.div
             initial={{ opacity: 0, scale: 0.96, y: 18 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
             transition={{ duration: 0.45, delay: 0.14, ease: [0.22, 1, 0.36, 1] }}
-            className="lg:col-span-5 min-w-0"
+            className="lg:col-span-5 min-w-0 flex justify-center lg:justify-end"
           >
-            <div className="relative space-y-4">
-              {/* Glow behind cards */}
+            <div className="relative w-full max-w-sm">
+              {/* Glow behind card */}
               <div
                 aria-hidden="true"
                 className="absolute -inset-2 rounded-3xl bg-gradient-to-r from-[#9A8168]/25 via-[#DEB67C]/20 to-[#614E3E]/35 blur-xl opacity-80"
               />
 
-              {/* Prominent Profile Portrait Card */}
-              <div className="relative rounded-2xl glass-panel border border-[#DEB67C]/25 p-4 sm:p-5 flex flex-col sm:flex-row items-center gap-4 sm:gap-5">
-                <div className="relative shrink-0 p-[2.5px] rounded-2xl bg-gradient-to-br from-[#F5EBD4] via-[#DEB67C] to-[#9A8168] shadow-[0_0_28px_-4px_rgba(222,182,124,0.45)]">
+              <div className="relative rounded-3xl glass-panel border border-[#DEB67C]/25 p-5 sm:p-6 flex flex-col items-center text-center">
+                <div className="relative w-full aspect-square max-w-[260px] p-[3px] rounded-2xl bg-gradient-to-br from-[#F5EBD4] via-[#DEB67C] to-[#9A8168] shadow-[0_0_32px_-6px_rgba(222,182,124,0.45)]">
                   <img
                     src={PERSONAL_INFO.avatarUrl}
                     alt={`${PERSONAL_INFO.name} portrait`}
-                    className="h-36 w-36 sm:h-40 sm:w-40 rounded-[14px] object-cover object-[50%_15%] bg-[#1a1410]"
+                    className="h-full w-full rounded-[13px] object-cover object-[50%_15%] bg-[#1a1410]"
                   />
                 </div>
-                <div className="min-w-0 text-center sm:text-left">
-                  <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-mono bg-[#614E3E]/70 border border-[#DEB67C]/40 text-[#F5EBD4] mb-2">
+
+                <div className="mt-5 w-full">
+                  <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-mono bg-[#614E3E]/70 border border-[#DEB67C]/40 text-[#F5EBD4] mb-2.5">
                     <span className="w-1.5 h-1.5 rounded-full bg-[#DEB67C] animate-pulse" />
                     Open to Opportunities
                   </span>
-                  <h2 className="font-display text-xl sm:text-2xl font-bold text-[#F5EBD4] truncate">
+                  <h2 className="font-display text-2xl font-bold text-[#F5EBD4]">
                     {PERSONAL_INFO.name}
                   </h2>
-                  <p className="text-xs sm:text-sm font-medium text-[#DEB67C] mt-0.5">
+                  <p className="text-sm font-medium text-[#DEB67C] mt-0.5">
                     B.Tech CSE &bull; Software &amp; AI/ML
                   </p>
-                  <p className="text-xs font-mono text-[#dfd3bc] mt-1.5">
-                    IMSEC, AKTU &bull; {PERSONAL_INFO.location}
+                  <p className="mt-1.5 inline-flex items-center justify-center gap-1.5 text-xs font-mono text-[#dfd3bc]">
+                    <MapPin className="w-3.5 h-3.5 text-[#9A8168]" />
+                    <span>IMSEC, AKTU &bull; {PERSONAL_INFO.location}</span>
                   </p>
-                  <div className="mt-3 flex flex-wrap justify-center sm:justify-start gap-1.5">
-                    <span className="px-2 py-0.5 rounded-md bg-[#9A8168]/25 border border-[#9A8168]/40 text-[10px] font-mono text-[#F5EBD4]">
+                  <div className="mt-4 pt-4 border-t border-[#F5EBD4]/10 flex flex-wrap justify-center gap-2">
+                    <span className="px-2.5 py-1 rounded-lg bg-[#9A8168]/25 border border-[#9A8168]/45 text-[11px] font-mono text-[#F5EBD4]">
                       GSSoC &apos;25
                     </span>
-                    <span className="px-2 py-0.5 rounded-md bg-[#9A8168]/25 border border-[#9A8168]/40 text-[10px] font-mono text-[#F5EBD4]">
+                    <span className="px-2.5 py-1 rounded-lg bg-[#9A8168]/25 border border-[#9A8168]/45 text-[11px] font-mono text-[#F5EBD4]">
                       SIH Participant
                     </span>
                   </div>
-                </div>
-              </div>
-
-              <div className="relative rounded-2xl glass-panel overflow-hidden border border-[#DEB67C]/20">
-                {/* Window Chrome */}
-                <div className="flex items-center justify-between px-4 py-2.5 border-b border-[#F5EBD4]/10 bg-[#614E3E]/30">
-                  <div className="flex items-center gap-2">
-                    <span className="w-2.5 h-2.5 rounded-full bg-[#DEB67C]" />
-                    <span className="w-2.5 h-2.5 rounded-full bg-[#9A8168]" />
-                    <span className="w-2.5 h-2.5 rounded-full bg-[#F5EBD4]/80" />
-                  </div>
-                  <span className="text-[11px] font-mono text-[#dfd3bc]">
-                    ayushi-rai &mdash; workspace
-                  </span>
-                  <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-[#9A8168]/25 text-[#F5EBD4] border border-[#9A8168]/45">
-                    READY
-                  </span>
-                </div>
-
-                {/* Interactive Tabs */}
-                <div className="flex items-center gap-1 px-3 pt-2 border-b border-[#F5EBD4]/10 bg-[#221a14]/90 overflow-x-auto">
-                  {CONSOLE_TABS.map((tab) => {
-                    const TabIcon = tab.icon;
-                    const selected = tab.id === activeTab;
-                    return (
-                      <button
-                        key={tab.id}
-                        type="button"
-                        onClick={() => setActiveTab(tab.id)}
-                        className={`inline-flex items-center gap-1.5 px-3 py-2 text-xs font-mono rounded-t-lg border-b-2 transition-colors whitespace-nowrap focus:outline-none ${
-                          selected
-                            ? 'border-[#DEB67C] text-[#F5EBD4] bg-[#614E3E]/45'
-                            : 'border-transparent text-[#b1a08d] hover:text-[#F5EBD4]'
-                        }`}
-                      >
-                        <TabIcon className="w-3.5 h-3.5 text-[#DEB67C]" />
-                        <span>{tab.label}</span>
-                      </button>
-                    );
-                  })}
-                </div>
-
-                {/* Code / Spec Body */}
-                <div className="p-4 sm:p-5 font-mono text-xs sm:text-[13px] leading-relaxed bg-[#221a14]/85 min-h-[195px]">
-                  <div className="text-[#9A8168] mb-3 select-none">
-                    // Interactive engineering snapshot
-                  </div>
-                  <AnimatePresence mode="wait">
-                    <motion.div
-                      key={currentTab.id}
-                      initial={{ opacity: 0, y: 6 }}
-                      animate={{ opacity: 1, y: 0 }}
-                      exit={{ opacity: 0, y: -6 }}
-                      transition={{ duration: 0.2 }}
-                      className="space-y-2.5"
-                    >
-                      <div className="text-[#dfd3bc]">
-                        <span className="text-[#DEB67C]">const</span>{' '}
-                        <span className="text-[#F5EBD4]">{currentTab.id}</span> = {'{'}
-                      </div>
-                      {currentTab.lines.map((line, index) => (
-                        <div key={line.key} className="pl-4 flex flex-wrap gap-x-1.5">
-                          <span className="text-[#9A8168] select-none mr-1.5">
-                            {String(index + 1).padStart(2, '0')}
-                          </span>
-                          <span className="text-[#dfd3bc]">{line.key}:</span>
-                          <span className={`${line.color} break-words`}>{line.value},</span>
-                        </div>
-                      ))}
-                      <div className="text-[#dfd3bc]">{'};'}</div>
-                    </motion.div>
-                  </AnimatePresence>
-                </div>
-
-                {/* Bottom Status Strip */}
-                <div className="flex items-center justify-between px-4 py-2.5 border-t border-[#F5EBD4]/10 bg-[#614E3E]/25 text-[11px] font-mono text-[#dfd3bc]">
-                  <span className="inline-flex items-center gap-1.5">
-                    <span className="w-1.5 h-1.5 rounded-full bg-[#9A8168]" />
-                    IMSEC &bull; AKTU
-                  </span>
-                  <span className="text-[#DEB67C]">Open to SWE &amp; AI/ML Roles</span>
                 </div>
               </div>
             </div>
